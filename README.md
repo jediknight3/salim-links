@@ -12,7 +12,7 @@ GitHub Pages: https://jediknight3.github.io/salim-links/
 
 ```js
 {
-  no: 13,
+  no: 14,
   cat: "주방",              // "주방" | "욕실" | "옷장·생활"
   tag: "",                 // 예: "가성비", "고급형" (없으면 빈 문자열)
   name: "상품명",
@@ -23,8 +23,21 @@ GitHub Pages: https://jediknight3.github.io/salim-links/
 }
 ```
 
-- 추가 후 `index.html`을 커밋·푸시하면 1분 안팎으로 페이지에 반영됩니다.
 - 가격이 바뀌면 `price`(와 `priceNote`)를 함께 갱신하세요.
+
+## 배포 구조
+- 공개 URL: https://jediknight3.github.io/salim-links/ (HTTPS 강제 적용)
+- GitHub Pages 게시 소스: `gh-pages` 브랜치 `/` — 빈 저장소에 `gh-pages` 브랜치를 처음 푸시하자 GitHub가 자동 활성화했습니다. (Pages 설정 변경 API는 현재 연결 토큰 권한으로 403이라 `main`으로 소스를 바꾸지 못했습니다.)
+- `main`과 `gh-pages` 내용은 항상 같게 둡니다. 수정 후에는:
+
+```bash
+cd work/salim-links
+git add -A && git commit -m "수정 내용"
+git push origin main
+git push origin main:gh-pages
+```
+
+- 푸시 후 1분 안팎으로 페이지에 반영됩니다.
 
 ## 고지
 - 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
