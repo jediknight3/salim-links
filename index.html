@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>살림꿀템 1분컷 · 상품 링크 모음</title>
+<meta name="description" content="1만 원대 자취·살림 꿀템 모음 (사기 전 30초 체크 포함)">
+<meta name="theme-color" content="#ff5a1f">
+<meta property="og:title" content="살림꿀템 1분컷 · 상품 링크 모음">
+<meta property="og:description" content="1만 원대 자취·살림 꿀템 모음 (사기 전 30초 체크 포함)">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff5a1f'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%EA%BF%80%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f4f5f8;
+    --bg-soft: #e9ebf1;
+    --card: #ffffff;
+    --text: #171a21;
+    --muted: #626a7a;
+    --line: #e3e6ed;
+    --accent: #ff5a1f;
+    --accent-dark: #e84a10;
+    --accent-soft: #fff1ea;
+    --badge-bg: #171a21;
+    --badge-text: #ffffff;
+    --check-bg: #fff7e6;
+    --check-line: #f3d9a4;
+    --check-text: #5c4300;
+    --cat-bg: #eef2ff;
+    --cat-text: #3645a6;
+    --shadow: 0 2px 10px rgba(20, 25, 40, .06);
+    --bar-bg: rgba(255, 255, 255, .94);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218;
+      --bg-soft: #171c26;
+      --card: #1a202b;
+      --text: #f1f3f7;
+      --muted: #a3abba;
+      --line: #2a3240;
+      --accent: #ff6b35;
+      --accent-dark: #ff814f;
+      --accent-soft: #2a1d15;
+      --badge-bg: #ff6b35;
+      --badge-text: #14161b;
+      --check-bg: #272115;
+      --check-line: #4d3d17;
+      --check-text: #f3d89a;
+      --cat-bg: #1e2743;
+      --cat-text: #a9b8ff;
+      --shadow: 0 2px 12px rgba(0, 0, 0, .35);
+      --bar-bg: rgba(18, 22, 30, .95);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.45;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  a { color: inherit; }
+  .wrap {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0 14px calc(86px + env(safe-area-inset-bottom));
+  }
+
+  /* ── Header ── */
+  header { padding: 28px 4px 14px; text-align: center; }
+  .logo-row { display: inline-flex; align-items: center; gap: 8px; }
+  .logo {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: var(--accent); color: #fff;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 17px; letter-spacing: -.5px;
+  }
+  h1 { margin: 0; font-size: 1.45rem; font-weight: 800; letter-spacing: -.03em; }
+  .tagline { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+  .yt-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 16px; padding: 11px 20px;
+    background: #e62117; color: #fff; text-decoration: none;
+    border-radius: 999px; font-weight: 700; font-size: .92rem;
+    box-shadow: 0 2px 8px rgba(230, 33, 23, .28);
+  }
+  .yt-btn svg { width: 19px; height: 19px; flex: none; }
+  .yt-btn:active { transform: scale(.98); }
+
+  /* ── Search & filter ── */
+  .controls {
+    position: sticky; top: 0; z-index: 10;
+    margin: 0 -14px; padding: 10px 14px 10px;
+    background: var(--bar-bg);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .search-box { position: relative; }
+  .search-box svg {
+    position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+    width: 17px; height: 17px; color: var(--muted); pointer-events: none;
+  }
+  #search {
+    width: 100%; padding: 11px 40px 11px 38px;
+    border: 1.5px solid var(--line); border-radius: 12px;
+    background: var(--card); color: var(--text);
+    font-size: 16px; font-family: inherit; outline: none;
+    -webkit-appearance: none; appearance: none;
+  }
+  #search::placeholder { color: var(--muted); opacity: .8; }
+  #search:focus { border-color: var(--accent); }
+  #clearSearch {
+    position: absolute; right: 7px; top: 50%; transform: translateY(-50%);
+    width: 30px; height: 30px; border: 0; border-radius: 50%;
+    background: transparent; color: var(--muted); font-size: 18px; cursor: pointer;
+    display: none; align-items: center; justify-content: center;
+  }
+  #clearSearch.show { display: inline-flex; }
+  .chips {
+    display: flex; gap: 6px; margin-top: 9px;
+    overflow-x: auto; scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; padding: 7px 13px; border-radius: 999px;
+    border: 1.5px solid var(--line); background: var(--card);
+    color: var(--muted); font-size: .84rem; font-weight: 600;
+    font-family: inherit; cursor: pointer; white-space: nowrap;
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--badge-bg); border-color: var(--badge-bg); color: var(--badge-text);
+  }
+
+  .count {
+    margin: 14px 4px 8px; font-size: .8rem; color: var(--muted);
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .count strong { color: var(--text); }
+
+  /* ── Cards ── */
+  #list { display: flex; flex-direction: column; gap: 12px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 15px 15px 14px;
+    box-shadow: var(--shadow);
+  }
+  .card-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    display: inline-block; padding: 3px 9px; border-radius: 7px;
+    background: var(--badge-bg); color: var(--badge-text);
+    font-size: .78rem; font-weight: 800; letter-spacing: .01em;
+  }
+  .tag {
+    display: inline-block; padding: 3px 8px; border-radius: 7px;
+    background: var(--accent-soft); color: var(--accent-dark);
+    font-size: .74rem; font-weight: 700;
+  }
+  .cat {
+    display: inline-block; padding: 3px 8px; border-radius: 7px;
+    background: var(--cat-bg); color: var(--cat-text);
+    font-size: .73rem; font-weight: 700;
+  }
+  .name {
+    margin: 9px 0 0; font-size: 1.02rem; font-weight: 700;
+    line-height: 1.4; letter-spacing: -.01em;
+  }
+  .price-row { margin-top: 6px; display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+  .price { font-size: 1.18rem; font-weight: 800; color: var(--accent-dark); letter-spacing: -.02em; }
+  .price-note { font-size: .76rem; color: var(--muted); }
+  .check {
+    margin-top: 11px; padding: 9px 11px;
+    background: var(--check-bg); border: 1px solid var(--check-line);
+    border-radius: 10px; color: var(--check-text);
+    font-size: .84rem; line-height: 1.5;
+  }
+  .check b { display: block; font-size: .74rem; font-weight: 800; margin-bottom: 2px; opacity: .9; }
+  .buy {
+    display: flex; align-items: center; justify-content: center; gap: 5px;
+    margin-top: 12px; padding: 12px 14px;
+    background: var(--accent); color: #fff; text-decoration: none;
+    border-radius: 12px; font-size: .95rem; font-weight: 800;
+    letter-spacing: -.01em;
+    box-shadow: 0 2px 8px rgba(255, 90, 31, .25);
+  }
+  .buy:active { background: var(--accent-dark); transform: scale(.99); }
+  @media (hover: hover) {
+    .buy:hover { background: var(--accent-dark); }
+    .chip:hover { border-color: var(--muted); }
+  }
+
+  .empty {
+    display: none; text-align: center; color: var(--muted);
+    padding: 44px 12px; font-size: .9rem;
+  }
+  .empty.show { display: block; }
+  .footer-note {
+    margin: 20px 6px 0; font-size: .76rem; color: var(--muted);
+    text-align: center; line-height: 1.6;
+  }
+  noscript p { text-align: center; color: var(--muted); font-size: .9rem; }
+
+  /* ── Fixed bottom disclosure ── */
+  .notice {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    background: var(--bar-bg);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line);
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  }
+  .notice-inner {
+    max-width: 480px; margin: 0 auto;
+    font-size: 11px; line-height: 1.5; color: var(--muted);
+    text-align: center;
+  }
+  .notice-inner span { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo-row">
+      <span class="logo" aria-hidden="true">꿀</span>
+      <h1>살림꿀템 1분컷</h1>
+    </div>
+    <p class="tagline">1만 원대 자취·살림 꿀템 모음 (사기 전 30초 체크 포함)</p>
+    <a class="yt-btn" href="https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EA%BF%80%ED%85%9C1%EB%B6%84%EC%BB%B7-o9d" target="_blank" rel="noopener noreferrer" aria-label="유튜브 채널 살림꿀템 1분컷 바로가기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+      유튜브 채널 바로가기
+    </a>
+  </header>
+
+  <div class="controls">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="search" type="search" inputmode="search" enterkeyhint="search" placeholder="번호 또는 키워드 검색 (예: 5호, 욕실)" aria-label="상품 번호 또는 키워드 검색" autocomplete="off">
+      <button id="clearSearch" type="button" aria-label="검색어 지우기">×</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="카테고리 필터">
+      <button class="chip" type="button" data-cat="전체" aria-pressed="true">전체</button>
+      <button class="chip" type="button" data-cat="주방" aria-pressed="false">주방</button>
+      <button class="chip" type="button" data-cat="욕실" aria-pressed="false">욕실</button>
+      <button class="chip" type="button" data-cat="옷장·생활" aria-pressed="false">옷장/생활</button>
+    </div>
+  </div>
+
+  <div class="count"><span>총 <strong id="countNum">0</strong>개 상품</span><span>가격은 결제 전 꼭 확인하세요</span></div>
+
+  <main id="list" aria-live="polite"></main>
+  <div class="empty" id="empty">검색 결과가 없어요.<br>번호(예: 3호)나 다른 키워드로 찾아보세요.</div>
+  <noscript><p>상품 목록을 보려면 JavaScript를 켜 주세요.</p></noscript>
+
+  <p class="footer-note">
+    ※ 상품명·가격·할인·재고는 쇼핑몰 사정에 따라 수시로 변동될 수 있습니다.<br>
+    구매 링크는 쿠팡 파트너스 제휴 링크입니다.
+  </p>
+</div>
+
+<!-- ── 상품 데이터: 새 호수를 올릴 때 이 배열에 객체 하나만 추가하면 카드·검색·필터가 자동 반영됩니다 ──
+     (추가 예시)
+     { no: 13, cat: "주방", tag: "", name: "상품명", price: "9,900원", priceNote: "", check: "사기 전 체크 한 줄", url: "https://link.coupang.com/a/..." },
+     cat 값: "주방" | "욕실" | "옷장·생활" -->
+<script>
+const PRODUCTS = [
+  {
+    no: 1,
+    cat: "주방",
+    tag: "",
+    name: "코멧 초강력 냉장고 자석 선반 2개입, 블랙",
+    price: "10,990원",
+    priceNote: "2개입 · 최대 3kg",
+    check: "자석이 붙는 철판 옆면인지 먼저 확인하세요 — 스테인리스·곡면은 안 붙어요.",
+    url: "https://link.coupang.com/a/jBGyEQ6CNo"
+  },
+  {
+    no: 2,
+    cat: "주방",
+    tag: "",
+    name: "달팽이리빙 퀴진드마망 실리콘 씽크대 물막이, 크림화이트, 1개",
+    price: "10,500원",
+    priceNote: "쿠폰 적용 시 9,450원",
+    check: "바닥면 흡착식이고 자를 수 없어요 — 싱크대 가로 폭 52.5cm를 먼저 재보세요.",
+    url: "https://link.coupang.com/a/jBMNavbJAG"
+  },
+  {
+    no: 3,
+    cat: "주방",
+    tag: "",
+    name: "코멧 홈 2단 슬라이딩 메쉬 주방선반, 어반모카",
+    price: "13,270원",
+    priceNote: "",
+    check: "가로 35cm 슬림 사이즈 — 하부장 폭과 문 여닫는 간섭을 먼저 확인하세요. (선반당 최대 6kg)",
+    url: "https://link.coupang.com/a/jBMQqL7x8K"
+  },
+  {
+    no: 5,
+    cat: "주방",
+    tag: "가성비",
+    name: "코멧 미끄럼방지 다용도 회전 트레이 대형, 화이트, 1개",
+    price: "7,940원",
+    priceNote: "로켓배송 · 조립 없이 바로",
+    check: "가로 32 × 높이 6.7cm — 칸 폭과 문 간섭을 먼저 재세요. 턱이 낮아 큰 용기·무거운 병은 주의.",
+    url: "https://link.coupang.com/a/jC7aOJHr2a"
+  },
+  {
+    no: 5,
+    cat: "주방",
+    tag: "고급형",
+    name: "찬란한쇼핑 고급형 다용도 회전 트레이 대용량 양념통 냉장고 화장품 정리함, 2단 화이트",
+    price: "24,390원",
+    priceNote: "높이조절 · 조립식 · 판매자 배송",
+    check: "2단·높이조절이 필요할 때만 — 조립식이라 설명서·조립이 아쉬웠다는 후기가 있어요.",
+    url: "https://link.coupang.com/a/jC7cxob8eH"
+  },
+  {
+    no: 6,
+    cat: "욕실",
+    tag: "",
+    name: "코멧 접착식 욕실선반, 1개",
+    price: "15,300원",
+    priceNote: "적정하중 5kg · 스테인리스",
+    check: "붙는 벽(타일·유리·메탈)인지 확인 — 접착 패드는 재사용 불가, 무거운 건 5시간 후에.",
+    url: "https://link.coupang.com/a/jC7kabFERg"
+  },
+  {
+    no: 7,
+    cat: "옷장·생활",
+    tag: "",
+    name: "코멧 6단 접이식 바지걸이, 화이트, 2개",
+    price: "10,410원",
+    priceNote: "2개입 · 1개당 5,205원",
+    check: "2개입 세트 · 간단 조립 필요 · 스테인리스라 사용 전 한 번 깨끗이 닦아서 쓰세요.",
+    url: "https://link.coupang.com/a/jDKC7LDhhQ"
+  },
+  {
+    no: 8,
+    cat: "옷장·생활",
+    tag: "",
+    name: "코멧 이동식 틈새 선반 3단, 화이트, 1개",
+    price: "12,990원",
+    priceNote: "50 × 13 × 80.5cm · 로켓배송",
+    check: "틈새 폭 13cm 이상인지 먼저 재기 — 무거운 건 아래 칸, 바퀴는 앞뒤로만 움직여요.",
+    url: "https://link.coupang.com/a/jDKBnKgQnc"
+  },
+  {
+    no: 10,
+    cat: "욕실",
+    tag: "",
+    name: "더자카 심플 철제 변기 욕실 선반, 화이트, 1개",
+    price: "7,900원",
+    priceNote: "34 × 15 × 7cm · 로켓배송",
+    check: "물탱크 뒤 틈을 먼저 재세요 — 바닥 철망이라 작은 물건은 빠져요. 가벼운 것만.",
+    url: "https://link.coupang.com/a/jInGshyg9Y"
+  },
+  {
+    no: 11,
+    cat: "주방",
+    tag: "",
+    name: "메이킹필터 후드제조사 납품 국산 3중망 주방 후드필터, 1개",
+    price: "11,000원~",
+    priceNote: "옵션·사이즈별 상이",
+    check: "필터를 빼서 가로×세로 직접 재기 — 3중망 확인, 필터가 2장이면 2개를 사야 해요.",
+    url: "https://link.coupang.com/a/jJJVgteCqG"
+  },
+  {
+    no: 12,
+    cat: "옷장·생활",
+    tag: "",
+    name: "아이끌레 웰컴 현관 미끄럼방지 발매트",
+    price: "8,500원~",
+    priceNote: "M 80×50 기준 · 로켓배송",
+    check: "문 아래 틈을 먼저 재세요 — 바닥면 PVC 논슬립 확인, 7mm로 얇아 가위 재단 가능.",
+    url: "https://link.coupang.com/a/jM3DMFMIpw"
+  },
+  {
+    no: 13,
+    cat: "옷장·생활",
+    tag: "",
+    name: "일상포인트 튼튼한 틈새 신발장 9단",
+    price: "11,900원",
+    priceNote: "",
+    check: "9단 세로 틈새 수납 — 현관 폭·문 열림 간섭을 먼저 재보고 조립하세요.",
+    url: "https://link.coupang.com/a/jOI5tEuEoe"
+  }
+];
+
+(function () {
+  const listEl = document.getElementById("list");
+  const countEl = document.getElementById("countNum");
+  const emptyEl = document.getElementById("empty");
+  const searchEl = document.getElementById("search");
+  const clearEl = document.getElementById("clearSearch");
+  const chipEls = Array.from(document.querySelectorAll(".chip"));
+
+  let activeCat = "전체";
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function normalize(s) {
+    return String(s).toLowerCase().replace(/\s+/g, "");
+  }
+
+  function matches(p, q) {
+    if (activeCat !== "전체" && p.cat !== activeCat) return false;
+    if (!q) return true;
+    const raw = normalize(q);
+    // 번호만 입력하면(예: 5, 5호, [5호]) 가격 숫자에 걸리지 않게 그 호수만 정확히 매칭
+    const numMatch = raw.match(/^\[?#?(\d+)호?\]?$/);
+    if (numMatch) return p.no === Number(numMatch[1]);
+    const hay = normalize(
+      "[" + p.no + "호] " + p.no + "호 " + p.name + " " + p.check + " " + p.tag + " " + p.cat + " " + p.price + " " + p.priceNote
+    );
+    const qq = raw.replace(/^\[|\]$/g, "");
+    return hay.indexOf(qq) !== -1;
+  }
+
+  function render() {
+    const q = searchEl.value.trim();
+    const items = PRODUCTS.filter(function (p) { return matches(p, q); });
+
+    listEl.innerHTML = items.map(function (p) {
+      const tagHtml = p.tag ? '<span class="tag">' + esc(p.tag) + '</span>' : "";
+      const noteHtml = p.priceNote ? '<span class="price-note">' + esc(p.priceNote) + '</span>' : "";
+      return (
+        '<article class="card">' +
+          '<div class="card-top">' +
+            '<span class="badge">' + esc("[" + p.no + "호]") + '</span>' +
+            tagHtml +
+            '<span class="cat">' + esc(p.cat) + '</span>' +
+          '</div>' +
+          '<h2 class="name">' + esc(p.name) + '</h2>' +
+          '<div class="price-row"><span class="price">' + esc(p.price) + '</span>' + noteHtml + '</div>' +
+          '<div class="check"><b>⚠️ 사기 전 30초 체크</b>' + esc(p.check) + '</div>' +
+          '<a class="buy" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 최저가 보기 →</a>' +
+        '</article>'
+      );
+    }).join("");
+
+    countEl.textContent = items.length;
+    emptyEl.classList.toggle("show", items.length === 0);
+  }
+
+  chipEls.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      activeCat = chip.dataset.cat;
+      chipEls.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
+      render();
+    });
+  });
+
+  function syncClear() {
+    clearEl.classList.toggle("show", searchEl.value.length > 0);
+  }
+  searchEl.addEventListener("input", function () { syncClear(); render(); });
+  clearEl.addEventListener("click", function () {
+    searchEl.value = "";
+    syncClear();
+    render();
+    searchEl.focus();
+  });
+
+  render();
+  syncClear();
+})();
+</script>
+
+<div class="notice" role="contentinfo">
+  <div class="notice-inner">
+    <span>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    <span>영상 속 장면은 AI로 생성한 연출 컷으로 실제 상품과 다를 수 있습니다.</span>
+  </div>
+</div>
+</body>
+</html>
