@@ -6,6 +6,7 @@ GitHub Pages: https://jediknight3.github.io/salim-links/
 ## 구성
 - `index.html` — 페이지 전체(스타일·데이터·스크립트가 한 파일에 들어 있음)
 - 상품 데이터는 `index.html` 안의 `PRODUCTS` 배열(JS 객체 리스트)로 관리합니다.
+- 페이지 맨 위 `가로 모음 영상` 섹션(`<section class="videos">`)은 최신 영상이 위로 오도록 제목·링크·썸네일을 `index.html`에 직접 적습니다. (제목은 유튜브 실제 제목 그대로)
 
 ## 새 상품(호수) 추가 방법
 `PRODUCTS` 배열 맨 끝에 객체 하나만 추가하면 카드·검색·카테고리 필터가 자동으로 반영됩니다.

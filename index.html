@@ -92,6 +92,51 @@
   .yt-btn svg { width: 19px; height: 19px; flex: none; }
   .yt-btn:active { transform: scale(.98); }
 
+  /* ── 가로 모음 영상 ── */
+  .videos { margin: 4px 0 16px; }
+  .videos-head {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px; margin: 0 4px 9px;
+  }
+  .videos-head h2 { margin: 0; font-size: 1.02rem; font-weight: 800; letter-spacing: -.02em; }
+  .videos-sub { font-size: .78rem; color: var(--muted); }
+  .video-list { display: flex; flex-direction: column; gap: 10px; }
+  .video-card {
+    display: block; overflow: hidden;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 16px; box-shadow: var(--shadow);
+    text-decoration: none; color: inherit;
+  }
+  .video-card:active { transform: scale(.99); }
+  .video-thumb { position: relative; aspect-ratio: 16 / 9; background: var(--bg-soft); }
+  .video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .video-play {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 52px; height: 52px; border-radius: 50%;
+    background: rgba(230, 33, 23, .92); color: #fff;
+    display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .3);
+  }
+  .video-play svg { width: 26px; height: 26px; margin-left: 2px; }
+  .video-badge {
+    position: absolute; left: 10px; top: 10px;
+    padding: 3px 8px; border-radius: 7px;
+    background: rgba(23, 26, 33, .82); color: #fff;
+    font-size: .72rem; font-weight: 700;
+  }
+  .video-body { padding: 11px 13px 12px; }
+  .video-title {
+    margin: 0; font-size: .92rem; font-weight: 700;
+    line-height: 1.42; letter-spacing: -.01em;
+  }
+  .video-go {
+    display: inline-flex; align-items: center; gap: 4px;
+    margin-top: 7px; font-size: .8rem; font-weight: 700; color: var(--accent-dark);
+  }
+  @media (hover: hover) {
+    .video-card:hover { border-color: var(--accent); }
+  }
+
   /* ── Search & filter ── */
   .controls {
     position: sticky; top: 0; z-index: 10;
@@ -236,6 +281,38 @@
       유튜브 채널 바로가기
     </a>
   </header>
+
+  <!-- ── 가로 모음 영상: 최신순으로 이 목록 맨 위에 추가 ── -->
+  <section class="videos" aria-labelledby="videosTitle">
+    <div class="videos-head">
+      <h2 id="videosTitle">한 번에 모아보기</h2>
+      <span class="videos-sub">가로 모음 영상 2편</span>
+    </div>
+    <div class="video-list">
+      <a class="video-card" href="https://www.youtube.com/watch?v=s5weNwEeGfo" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb">
+          <img src="https://i.ytimg.com/vi/s5weNwEeGfo/maxresdefault.jpg" alt="" width="1280" height="720">
+          <span class="video-badge">가로 모음</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>
+        </div>
+        <div class="video-body">
+          <h3 class="video-title">[광고] 자취·살림 꿀템 5선 + 주방 수납 실수 3가지 한 번에 모아보기｜주방·욕실·현관 정리 추천 (모두 만 원 안팎)</h3>
+          <span class="video-go">YouTube에서 보기 →</span>
+        </div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=Z6Jbb-817fA" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb">
+          <img src="https://i.ytimg.com/vi/Z6Jbb-817fA/maxresdefault.jpg" alt="" width="1280" height="720">
+          <span class="video-badge">가로 모음</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>
+        </div>
+        <div class="video-body">
+          <h3 class="video-title">[광고] 자취·살림 꿀템 7선 한 번에 모아보기｜주방·욕실·옷장 정리 추천 (모두 1만 원대)</h3>
+          <span class="video-go">YouTube에서 보기 →</span>
+        </div>
+      </a>
+    </div>
+  </section>
 
   <div class="controls">
     <div class="search-box">
